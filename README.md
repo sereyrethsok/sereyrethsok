@@ -16,5 +16,5 @@ I am Sok Sereyreth, a first-year Computer Science (Software Engineering) student
 - Perplexity: web-backed search with clickable links
 - Semantic Scholar: finding peer-reviewed academic papers
 
-## Contact
+## Contact info
 - Professional link only:No contact
