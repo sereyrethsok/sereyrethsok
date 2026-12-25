@@ -17,4 +17,4 @@ I am Sok Sereyreth, a first-year Computer Science (Software Engineering) student
 - Semantic Scholar: finding peer-reviewed academic papers
 
 ## Contact
-- Gmail: sereyrethsm@gmail.com
+- Professional link only(No contact)
